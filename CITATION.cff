@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Ahmed
+    given-names: Tauqeer
+    affiliation: "Celmore Cable Industries (Pvt) Limited, Hattar, Pakistan"
+title: "Finite-precision degradation of a four-dimensional chaotic driver: code and results"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
